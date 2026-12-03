@@ -19,6 +19,10 @@ name = "health"
 path = "api/health.rs"
 
 [[bin]]
+name = "probe"
+path = "api/probe.rs"
+
+[[bin]]
 name = "validity"
 path = "api/validity.rs"
 
